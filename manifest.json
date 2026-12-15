@@ -1,0 +1,20 @@
+
+{
+  "id": "./",
+  "name": "HANDBALL ANALYTICS",
+  "short_name": "HB ANALYTICS",
+  "description": "HANDBALL ANALYTICS STUDENT APP",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f8",
+  "theme_color": "#172b4d",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
